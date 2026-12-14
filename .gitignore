@@ -1,0 +1,16 @@
+
+*.zip
+*.rar
+*.7z
+builds/
+export/
+
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+.vscode/
+.idea/
+*.swp
